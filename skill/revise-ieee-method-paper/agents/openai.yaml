@@ -1,0 +1,5 @@
+interface:
+  display_name: "IEEE Method Paper Reviser"
+  short_description: "Audit and revise method-heavy IEEE LaTeX papers"
+  default_prompt: "Use $revise-ieee-method-paper to audit and revise my IEEE LaTeX manuscript while preserving method and experiment consistency."
+
