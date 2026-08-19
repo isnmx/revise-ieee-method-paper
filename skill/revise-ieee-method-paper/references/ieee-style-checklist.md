@@ -7,6 +7,10 @@
 - Remove throat-clearing phrases and repeated roadmaps.
 - Avoid explaining the same symbol immediately before and after its equation.
 - Prefer `where` clauses for short definitions and prose for interpretation.
+- For algorithm descriptions, explain each state transition and branch purpose
+  once; do not repeat the full pseudocode in surrounding prose.
+- Use a compact closure paragraph to state each section's upstream input,
+  current output, and downstream consumer.
 
 ## Equations
 
@@ -35,6 +39,12 @@ Use labels and `\eqref{}` rather than hard-coded equation numbers.
 - Use `sample-level proxy` when a realized statistic equals mutual information only in expectation.
 - State whether an ordering, decomposition, or heuristic is analytical or operational.
 - Avoid `optimal`, `guaranteed`, and `significant` without the required proof or statistical evidence.
+- Present the closed-loop mechanism as the contribution when entropy, KL
+  divergence, contextual bandits, or other standard tools are supporting
+  components.
+- Use `reference-relative`, `heuristic`, `sample-level proxy`, and
+  `successfully associated feedback` when those qualifications are required by
+  the mathematics.
 
 ## IEEE LaTeX
 
@@ -43,4 +53,6 @@ Use labels and `\eqref{}` rather than hard-coded equation numbers.
 - Keep captions self-contained and concise.
 - Prefer ASCII asset filenames for submission portability.
 - Compile bibliography and resolve all warnings before handoff.
-
+- Render the final PDF and inspect every page for equation clipping, table and
+  algorithm overflow, missing glyphs, abnormal whitespace, and unreadable
+  equation density. Compilation alone is not visual validation.

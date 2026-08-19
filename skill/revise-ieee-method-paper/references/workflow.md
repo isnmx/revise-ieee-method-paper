@@ -5,10 +5,11 @@
 1. Intake and source freeze
 2. Structural audit
 3. Method contract
-4. Core-method revision
-5. Reverse synchronization
-6. Evidence alignment
-7. Integration and finalization
+4. Closure audit
+5. Core-method revision
+6. Reverse synchronization
+7. Evidence alignment
+8. Integration and finalization
 
 ## 1. Intake and source freeze
 
@@ -38,9 +39,22 @@ Summarize the method as interfaces rather than prose:
 
 Resolve contradictions before final prose.
 
+Extend the contract with five ledgers: event/deadline; information boundary;
+message authority after packing; reference/deployed trajectory coupling; and
+feedback censoring. Each ledger records the owner, availability condition,
+deadline, and downstream consumer of the relevant object.
+
 Deliverable: a frozen method contract and notation ledger.
 
-## 4. Core-method revision
+## 4. Closure audit
+
+Before rewriting the core method, audit objective closure, trajectory closure,
+causal timing, resource accounting, subsection interfaces, and the learning
+target under delivery and feedback censoring. Produce a closure matrix with
+owner, input, output, deadline, and evidence for each interface. Missing
+feedback must not be silently imputed as a zero-valued sample.
+
+## 5. Core-method revision
 
 Revise in dependency order:
 
@@ -54,7 +68,7 @@ For each subsection, define its purpose, paragraph logic, equations, online inpu
 
 Deliverable: synchronized method sections.
 
-## 5. Reverse synchronization
+## 6. Reverse synchronization
 
 Once the method is stable:
 
@@ -66,15 +80,18 @@ Once the method is stable:
 
 Deliverable: Introduction and System Model consistent with the method.
 
-## 6. Evidence alignment
+## 7. Evidence alignment
 
 Map every proposed mechanism to implementation, metric, experiment, and claim. Flag obsolete experiments rather than renaming them. Distinguish complete communication cost from semantic-payload proxies.
 
 Deliverable: method--implementation--experiment matrix and rerun list.
 
-## 7. Integration and finalization
+## 8. Integration and finalization
 
 Merge into the source-of-truth file, compile, inspect warnings, and check the rendered PDF. Apply the IEEE style checklist only after technical closure. Re-run the deterministic audit after every major merge.
 
 Deliverable: compile-passing manuscript and residual-risk report.
 
+For algorithm-heavy papers, inspect pseudocode and prose together: candidate
+filtering, packing, fusion ordering, feedback assignment, and update delay must
+agree exactly. Report any mismatch as a reproducibility issue.

@@ -50,4 +50,3 @@ Use `communication efficiency` only when the measured quantity supports that sco
 - Robustness: dynamics, topology, loss, delay, and team-size shifts relevant to the claims.
 
 Never invent missing results. Produce a rerun plan instead.
-
